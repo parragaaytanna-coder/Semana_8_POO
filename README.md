@@ -1,6 +1,6 @@
 # Sistema de Gestión de Restaurante (`restaurante_app`)
 
-**Estudiante:** Tu Nombre Completo Aquí  
+**Estudiante:** Aytanna Scarleth Párraga Lobato  
 **Asignatura:** Programación Orientada a Objetos  
 **Semana:** Semana 8 - Taller Práctico  
 
