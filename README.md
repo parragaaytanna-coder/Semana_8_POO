@@ -12,7 +12,7 @@ Este sistema es una aplicación de consola modular desarrollada en Python para l
 ---
 
 ## 2. Estructura del Proyecto
-El proyecto respeta la organización modular por capas solicitada:
+El proyecto respeta la organización modular por capas:
 
 ```text
 restaurante_app/
